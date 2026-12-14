@@ -11,7 +11,19 @@ void draw(){
   strokeWeight(3);
   
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
-  ellipse(50,50,100,80);
+  ellipse(180,320,150,150);
+  ellipse(180,200,100,100);
+  ellipse(180,130,75,75);
+  rect(155,45,50,50);
+  line(155,95,130,100);
+  line(155,95,250,100);
+  ellipse(170,120,10,10);
+  ellipse(200,120,10,10);
+  line(200,140,227,133);
+
+  
+
+
   
 
 }
